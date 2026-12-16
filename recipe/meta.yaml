@@ -3,7 +3,7 @@
 
 package:
   name: r-censusapi
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: dbbf6c3597f773c3f12dc739d019f04fad032263caa405378fbed43122a44a42
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
